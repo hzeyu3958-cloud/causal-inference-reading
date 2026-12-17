@@ -1,0 +1,11 @@
+# 系统/编辑器临时文件
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python 缓存（若后续接手任务产生）
+__pycache__/
+*.pyc
