@@ -11,6 +11,7 @@
 | 你想做什么 | 去哪里 |
 | --- | --- |
 | 了解全局、我该从哪开始 | [`notes/handoff/AGENT_HANDOFF.md`](notes/handoff/AGENT_HANDOFF.md) ← **第一入口** |
+| **写课程论文 / 图表怎么排版** | [`notes/course-paper/写作指引.md`](notes/course-paper/写作指引.md) ← **含老师要求、样图排版规范、真实数字表格、待办清单** |
 | 笔记可信吗、哪里被修正过 | [`notes/handoff/REVIEW_第二轮复核.md`](notes/handoff/REVIEW_第二轮复核.md) ← **复核记录** |
 | 查某个方法/概念怎么讲、代码怎么写 | [`notes/cross-cutting/`](notes/cross-cutting/) 概念词典 / 识别策略速查 / Stata 命令手册 |
 | 看某一讲的精读总结 | [`notes/lectures/`](notes/lectures/) |
@@ -67,7 +68,11 @@
 ├── README.md                      # 本文件：总入口
 ├── notes/
 │   ├── handoff/
-│   │   └── AGENT_HANDOFF.md       # ★ Agent 接手指南（任务清单 + 数据状态）
+│   │   ├── AGENT_HANDOFF.md       # ★ Agent 接手指南（任务清单 + 数据状态）
+│   │   └── REVIEW_第二轮复核.md   # ★ 精读复核记录（修正了什么、确认了什么）
+│   ├── course-paper/              # ★ 课程论文写作指引
+│   │   ├── 写作指引.md            #   老师要求 + 排版规范 + 真实数字表格 + 待办
+│   │   └── assets/                #   老师要求课件图、样图样式参考
 │   ├── cross-cutting/             # 跨资料知识地图（5 份）
 │   ├── lectures/                  # 逐讲精读笔记（11 份）
 │   └── papers/                    # 论文精读笔记（3 份）
