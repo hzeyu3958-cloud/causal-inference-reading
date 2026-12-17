@@ -11,6 +11,7 @@
 | 你想做什么 | 去哪里 |
 | --- | --- |
 | 了解全局、我该从哪开始 | [`notes/handoff/AGENT_HANDOFF.md`](notes/handoff/AGENT_HANDOFF.md) ← **第一入口** |
+| 笔记可信吗、哪里被修正过 | [`notes/handoff/REVIEW_第二轮复核.md`](notes/handoff/REVIEW_第二轮复核.md) ← **复核记录** |
 | 查某个方法/概念怎么讲、代码怎么写 | [`notes/cross-cutting/`](notes/cross-cutting/) 概念词典 / 识别策略速查 / Stata 命令手册 |
 | 看某一讲的精读总结 | [`notes/lectures/`](notes/lectures/) |
 | 看某篇论文的精读总结 | [`notes/papers/`](notes/papers/) |
